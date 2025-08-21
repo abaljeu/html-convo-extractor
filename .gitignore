@@ -1,0 +1,43 @@
+# Output and build directories
+/output/
+/temp/
+/html/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.log
+
+# Documentation
+/docs/
+/doc/
+*.pdf
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# IDE/editor files
+.vscode/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env.*
+*.local
+
+# Shell
+*.sh~
+
+# Others
+*.lock
